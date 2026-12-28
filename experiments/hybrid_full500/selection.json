@@ -1,0 +1,17 @@
+{
+  "selected_alpha": 0.5,
+  "gamma": 0.4,
+  "candidates": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "selection_pairs": 500,
+  "scope": "our485 + eval15",
+  "criterion": "Equal-weight mean of min-max normalized mean PSNR and mean SSIM, maximized over interior alpha candidates (endpoints included in normalization).",
+  "evaluation": "Parameters selected and evaluated on the same 500 pairs; no independent generalization claim.",
+  "provenance": "485 existing measured sweep rows per alpha plus 15 newly scored pairs per alpha from lossless previously computed Gamma and HE image outputs. Endpoint and alpha=0.5 values verified on all 500 pairs against the formal benchmark; stored alpha=0.5 images verified pixel-for-pixel on eval15.",
+  "validation_atol": 1e-10
+}

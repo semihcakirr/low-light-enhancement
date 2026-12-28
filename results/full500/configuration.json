@@ -1,0 +1,18 @@
+{
+  "dataset": "LOL-v1",
+  "scope": "our485 + eval15 (500 matched pairs)",
+  "parameters": {
+    "gamma": 0.4,
+    "clip": 2.0,
+    "tiles": 8,
+    "sigma": 30.0,
+    "alpha": 0.5
+  },
+  "metric_space": "RGB uint8; arithmetic mean of individual pair PSNR and SSIM",
+  "hybrid_caveat": "Alpha was selected and evaluated on the same 500 pairs; the results are descriptive, not an independent holdout.",
+  "versions": {
+    "opencv": "4.14.0",
+    "numpy": "2.3.5",
+    "scikit_image": "0.26.0"
+  }
+}

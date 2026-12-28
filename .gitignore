@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+data/LOL/
+data/lol_dataset.zip
+data/*.part
+web_demo/data/
+results/reproduced*/
+results/eval15/
+experiments/reproduced*/
